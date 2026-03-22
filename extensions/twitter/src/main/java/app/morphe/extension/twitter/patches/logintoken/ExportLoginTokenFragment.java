@@ -115,8 +115,7 @@ public class ExportLoginTokenFragment extends Fragment {
                             accountManager.setAuthToken(account, "com.twitter.android.oauth.token.secret", "a");
                             // Show restart dialog
                             new AlertDialog.Builder(getContext())
-                                    .setTitle(StringRef.str("piko_pref_success"))
-                                    .setMessage(StringRef.str("piko_login_token_import_success_restart_required"))
+                                    .setMessage(StringRef.str("settings_restart"))
                                     .setPositiveButton(android.R.string.ok, (dialog1, which1) -> Utils.restartApp(getContext()))
                                     .setNegativeButton(android.R.string.cancel, null)
                                     .setCancelable(false)
