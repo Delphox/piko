@@ -126,8 +126,6 @@ public class ActivityHook {
             toolbarText = "piko_pref_customisation_change_app_icon";
         }else if (activity_name.equals(Settings.EXPORT_LOGIN_TOKEN)) {
             toolbarText = "piko_pref_export_login_token";
-        }else if (activity_name.equals(Settings.FORCE_REMOVE_ACCOUNT)) {
-            toolbarText = "piko_pref_force_remove_account";
         }
         return Utils.getResourceString(toolbarText);
     }

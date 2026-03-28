@@ -35,15 +35,15 @@ Therefore, you can restore this information and log in after re-installation.
 
 ## A note when removing account from the app
 
-Please be careful if you want to remove your account from one device/app after importing your token into another device/app.
+Please be careful if you want to remove an account from one device after importing the token into another device.
 
-Logging out from settings will log you out of the session associated with that token, and therefore you will also be logged out of any other devices that are logged in with the same token.
+Logging out from settings will log out of the session associated with that token.  
+Therefore, if you simply press the logout button in the settings, you will also be logged out of other devices using the same token.
 
-To remove your account from the app without logging out, please use the following method.
+There are two ways to remove an account from the app without logging out.
 
-- Use "Force remove account" setting (recommended)
-- Press the Logout button in airplane mode
-- Uninstall the app (If you only have one account logged in)
+- Press the Logout button in airplane mode. (no internet connections)
+- If the app has only one account currently logged in, just uninstall and reinstall the app.
 
 ## Troubleshooting
 

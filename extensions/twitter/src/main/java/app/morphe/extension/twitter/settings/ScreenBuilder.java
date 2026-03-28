@@ -1049,15 +1049,6 @@ public class ScreenBuilder {
                            null
                    )
            );
-           addPreference(category,
-                   helper.buttonPreference(
-                           StringRef.str("piko_pref_force_remove_account"),
-                           StringRef.str("piko_pref_force_remove_account_desc"),
-                           Settings.FORCE_REMOVE_ACCOUNT,
-                           "ic_vector_passkey",
-                           null
-                   )
-           );
        }
     }
 

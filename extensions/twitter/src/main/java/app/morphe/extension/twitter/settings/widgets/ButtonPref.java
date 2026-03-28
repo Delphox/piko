@@ -129,10 +129,6 @@ public class ButtonPref extends Preference {
                     } else if (key.equals(Settings.CHANGE_APP_ICON)) {
                         fragment = new IconSelectorFragment();
                     } else if (key.equals(Settings.EXPORT_LOGIN_TOKEN)) {
-                        bundle.putBoolean("isRemoveAccount", false);
-                        fragment = new ExportLoginTokenFragment();
-                    } else if (key.equals(Settings.FORCE_REMOVE_ACCOUNT)) {
-                        bundle.putBoolean("isRemoveAccount", true);
                         fragment = new ExportLoginTokenFragment();
                     } else {
                         ActivityHook.startActivity(key);
