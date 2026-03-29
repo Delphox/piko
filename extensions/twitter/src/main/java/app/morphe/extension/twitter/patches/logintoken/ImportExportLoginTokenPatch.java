@@ -94,7 +94,7 @@ public class ImportExportLoginTokenPatch {
             // we do not use Utils.restartApp() which calls System.exit(0) for safety.
             new AlertDialog.Builder(context)
                     .setTitle(StringRef.str("piko_pref_success"))
-                    .setMessage(StringRef.str("piko_login_token_import_success_restart_required"))
+                    .setMessage(StringRef.str("piko_login_token_import_success_reopen_required"))
                     .setPositiveButton(android.R.string.ok, (dialog, which) -> {
                         if (context instanceof Activity activity)
                             activity.finish();

@@ -47,9 +47,13 @@ There are two ways to remove an account from the app without logging out.
 
 ## Troubleshooting
 
-**Q: After imported an account, it immediately logged out with a notification "You were logged out of @username due to an error."**
+**Q: After importing a token, a notification "You were logged out of @username due to an error." appears immediately.**
 
-A: That token has already been logged out. It cannot be used.
+A: The session has already been logged out. That token cannot be used.
+
+**Q: After importing a token, it's not logged in even after restarting the app, but there is no notification.**
+
+A: Allow notifications for the X app and try again.
 
 ## Appendix
 
