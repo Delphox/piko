@@ -206,6 +206,7 @@
     <string name="piko_array_media">メディア</string>
     <string name="piko_array_light_mode">ライトモード</string>
     <!-- App icon strings -->
+    <string name="piko_app_icon_thanks">iOSのアプリアイコンを提供してくれた@NeoFreeBirdに感謝します</string>
     <!-- Category -->
     <!-- Icon names -->
 </resources>
