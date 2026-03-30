@@ -1,3 +1,19 @@
+# [3.2.0](https://github.com/Delphox/piko/compare/v3.1.0...v3.2.0) (2026-03-30)
+
+
+### Bug Fixes
+
+* Force remove account doesn't work ([655e4c1](https://github.com/Delphox/piko/commit/655e4c1964cc060d76f16a9b1bf7012a5de3d52f))
+* **Twitter:** Fix `Customize notification tabs` patch on 11.78.xx ([05958d2](https://github.com/Delphox/piko/commit/05958d2de69935b2a9de1550f06eeed4e2debaee))
+* **Twitter:** Fix `Log server response` patch on 11.77.xx ([c2111f1](https://github.com/Delphox/piko/commit/c2111f1fd166107eefc436c38f320bd1db33a905))
+* **Twitter:** Fix GIFs downloading as image via native downloader ([d18317a](https://github.com/Delphox/piko/commit/d18317a4f7b7e013765143f33d34807e3764a063))
+
+
+### Features
+
+* Add `Import/export login token` patch ([4fe09bd](https://github.com/Delphox/piko/commit/4fe09bd2aa71e50b31ce48dcef4de6c6f44b4889))
+* **Bring back twitter:** Use strings from Twitter 9.98.0 for all languages ([ebcfb9a](https://github.com/Delphox/piko/commit/ebcfb9ae7bdbb8f3648b4191ee7c448ee4f6c90a))
+
 <<<<<<< HEAD
 # [3.1.0](https://github.com/crimera/piko/compare/v3.0.0...v3.1.0) (2026-03-29)
 
