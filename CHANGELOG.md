@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # [3.1.0](https://github.com/crimera/piko/compare/v3.0.0...v3.1.0) (2026-03-29)
 
 
@@ -12,6 +13,8 @@
 
 * **Bring back twitter:** Use strings from Twitter 9.98.0 for all languages ([68cf8c3](https://github.com/crimera/piko/commit/68cf8c379292ddfb80e3d11b7851703ffb7eca8b))
 
+=======
+>>>>>>> d8d9776b138d615bb3fa8bd20486e341233017bd
 # [3.1.0-dev.2](https://github.com/crimera/piko/compare/v3.1.0-dev.1...v3.1.0-dev.2) (2026-03-27)
 
 
