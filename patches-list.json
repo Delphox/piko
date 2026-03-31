@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0-dev.6",
+  "version": "3.2.0",
   "patches": [
     {
       "name": "Add ability to copy media link",
@@ -680,6 +680,20 @@
       "dependencies": [
         "ResourcePatch",
         "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.twitter.android": null
+      },
+      "options": []
+    },
+    {
+      "name": "Import/Export login token",
+      "description": "Adds an feature to export and import the token of accounts. This is useful when logging in on your second device or when re-installing piko.",
+      "use": true,
+      "dependencies": [
+        "ResourcePatch",
+        "BytecodePatch",
+        "ResourcePatch"
       ],
       "compatiblePackages": {
         "com.twitter.android": null
